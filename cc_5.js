@@ -4,6 +4,7 @@ let employees = [
     {name: "nisha", hourlyRate: 14, hoursWorked: 52},
     {name: "didi", hourlyRate: 50, hoursWorked: 17}
 ]
+// function that returns pay for up to only 40 hours
 function calculateBasePay(rate, hours) {
     let regularHours = hours > 40 ? 40 : hours
     return rate * regularHours;
@@ -12,12 +13,14 @@ function calculateBasePay(rate, hours) {
 }
 console.log(calculateBasePay(18, 45))
 
+// function that returns 1.5x rate for hours over 40
 function calculateOvertimePay(rate, hours) {
     let overtimeHours = hours < 40 ? 40: hours
     return rate * (overtimeHours * 1.5);
 }
 console.log(calculateOvertimePay(18, 53))
 
+// function that returns grosspay
 function calculateTaxes(grossPay) {
     let netPay = grossPay * .15
     return netPay;
