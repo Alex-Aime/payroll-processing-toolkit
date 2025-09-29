@@ -46,4 +46,5 @@ function processPayRoll(employee) {
 let employee_1 = {name: "nisha", hourlyRate: 14, hoursWorked: 52}
 console.log(processPayRoll(employee_1))
 
-// 
+// payroll for each employee
+employees.forEach(em => console.log(processPayRoll(em)));
