@@ -1,5 +1,5 @@
 let employees = [
-    {name: "sara", hourlyRate: 18, hoursWorked: 25},
+    {name: "sara", hourlyRate: 18, hoursWorked: 60},
     {name: "tommy", hourlyRate: 27, hoursWorked: 33},
     {name: "nisha", hourlyRate: 14, hoursWorked: 52},
     {name: "didi", hourlyRate: 50, hoursWorked: 17}
