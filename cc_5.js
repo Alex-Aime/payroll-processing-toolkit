@@ -15,14 +15,35 @@ console.log(calculateBasePay(18, 45))
 
 // function that returns 1.5x rate for hours over 40
 function calculateOvertimePay(rate, hours) {
-    let overtimeHours = hours < 40 ? 40: hours
-    return rate * (overtimeHours * 1.5);
+    let overtimeHours = hours > 40 ? (hours - 40): 0
+    return overtimeHours * (rate * 1.5);
 }
 console.log(calculateOvertimePay(18, 53))
 
 // function that returns grosspay
 function calculateTaxes(grossPay) {
-    let netPay = grossPay * .15
-    return netPay;
+    return grossPay * .15;
 }
 console.log(calculateTaxes(1200))
+
+// function that returns an object
+function processPayRoll(employee) {
+    const basePay = calculateBasePay(employee.hourlyRate, employee.hoursWorked)
+    const overtimePay = (employee.hourlyRate, employee.hoursWorked)
+    const grossPay = overtimePay + basePay
+    const taxes = calculateTaxes(grossPay)
+    const netPay = grossPay - taxes
+
+    return {
+    name: employee.name,
+    basePay: basePay,
+    overtimePay: overtimePay,
+    grossPay: grossPay,
+    netPay: netPay  
+}
+
+}
+let employee_1 = {name: "nisha", hourlyRate: 14, hoursWorked: 52}
+console.log(processPayRoll(employee_1))
+
+// 
